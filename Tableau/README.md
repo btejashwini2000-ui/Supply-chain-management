@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard that tracks how well orders are processed, shipped and delivered: on-time delivery, delays, order cycle time, fill rate and shipping cost, broken down by carrier, ship mode and month.
 
-![Tableau Order & Delivery Performance Dashboard](tableau_dashboard.png)
+![Tableau Order & Delivery Performance Dashboard](tableau%20dashboard.png)
 
 ## KPIs
 
