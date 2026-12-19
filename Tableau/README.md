@@ -8,7 +8,7 @@ An interactive Tableau dashboard that tracks how well orders are processed, ship
 
 | KPI | Result | How it is calculated |
 |-----|--------|----------------------|
-| Avg Delay Days | 4.3 days | Average delay of late orders only |
+| Avg Delay Days | 4.29 days | Average delay of late orders only |
 | Order Cycle Time | 11.4 days | Average days from order date to actual delivery |
 | Avg Processing Time | 4.9 days | Average days from order to shipment |
 | Fill Rate % | 96.9% | Shipped quantity / ordered quantity |
