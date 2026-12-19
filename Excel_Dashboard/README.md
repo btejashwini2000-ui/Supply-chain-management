@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that gives executives a one-page view of supply chain performance: revenue, profitability, on-time delivery, order fulfilment and supplier reliability.
 
-![Excel Executive Dashboard](excel_dashboard.png)
+![Excel Executive Dashboard](excel%20dashboard.png)
 
 ## KPIs
 
