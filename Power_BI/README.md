@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that compares how reliable suppliers are on paper with how they actually perform on delivery. It tracks on-time delivery, delays, fill rate and the gap between each supplier's reliability score and their real results, by supplier tier, supplier and ship mode.
 
-![Power BI Supplier Performance Dashboard](powerbi_dashboard.png)
+![Power BI Supplier Performance Dashboard](PowerBi%20Dashboard.png)
 
 ## KPIs
 
